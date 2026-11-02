@@ -1,13 +1,13 @@
-# ♡ natsuki!! // iamanuclearwarhead ♡
+# ♡ angel devil // iamanuclearwarhead 
 
-> ₍ᐢ. .ᐢ₎ *sudo opsec ~* ✧°
+> sudo opsec ~* ✧°
 
 ```c
 #include <stdio.h>
 //sudo opsec
 int main() {
-    printf("holy opsec (◕‿◕✿)\n");
-    return ♡;
+    printf("holy opsec\n");
+    return vladih;
 }
 ```
 i use arch btw
