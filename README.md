@@ -1,4 +1,4 @@
-# ♡ angel devil // iamanuclearwarhead 
+# ♡ Mizi // iamanuclearwarhead 
 
 > sudo opsec ~* ✧°
 
