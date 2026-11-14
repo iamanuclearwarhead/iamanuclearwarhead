@@ -7,7 +7,7 @@
 //sudo opsec
 int main() {
     printf("holy opsec\n");
-    return vladih;
+    return domain;
 }
 ```
 i use arch btw
