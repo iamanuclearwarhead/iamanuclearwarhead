@@ -1,4 +1,4 @@
-# ♡ Mizi // iamanuclearwarhead 
+# ♡ fami // iamanuclearwarhead 
 
 > sudo opsec ~* ✧°
 
@@ -11,6 +11,7 @@ int main() {
 }
 ```
 i use arch btw
+i use gentoo too 👀👀👀
 > holy opsec
 
 ## ou buh
